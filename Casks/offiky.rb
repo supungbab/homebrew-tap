@@ -1,6 +1,6 @@
 cask "offiky" do
-  version "2.65.0"
-  sha256 "b58cbb3c4200cf721dc1fc39d319d3caee1bb19c65a8b007e6c381bc4a9cc4ba"
+  version "2.66.0"
+  sha256 "3a2fb234fbe2ad52f31bae04dcc7dcc22aa3e8c4c95d6dceb0ff5b58e5a99834"
 
   url "https://github.com/supungbab/offiky/releases/download/v#{version}/Offiky.zip"
   name "Offiky"
